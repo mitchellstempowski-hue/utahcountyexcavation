@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="Utah County Excavation — excavation and grading in Utah County, Utah">
+  <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#241207"/><stop offset="1" stop-color="#7c2d12"/></linearGradient></defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" opacity="0.92">
+    <path d="M70 470 L300 250 L430 360 L560 240 L790 470"/>
+    <path d="M820 470 L900 330 L960 400 L1030 300 L1130 470"/>
+    <path d="M48 486 L1152 486"/>
+    <path d="M150 486 L190 410 L250 410 L268 486 M880 486 L920 420 L990 420 L1010 486"/>
+    <circle cx="980" cy="140" r="40"/>
+  </g>
+  <g fill="#c2410c"><circle cx="205" cy="470" r="16"/><circle cx="945" cy="470" r="16"/></g>
+  <text x="80" y="150" font-family="Arial, Helvetica, sans-serif" font-size="82" font-weight="800" fill="#ffffff">Utah County <tspan fill="#fb923c">Excavation</tspan></text>
+  <text x="84" y="214" font-family="Arial, Helvetica, sans-serif" font-size="38" fill="#f3e2d3">Basement Digs · Lot Prep · Grading — Utah County, UT</text>
+  <text x="84" y="566" font-family="Arial, Helvetica, sans-serif" font-size="34" font-weight="700" fill="#ffffff">Typical Basement Dig $8,000–$18,000 · Estimates Checked Dec 2026</text>
+</svg>
