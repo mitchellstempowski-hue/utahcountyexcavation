@@ -33,3 +33,7 @@ Utah County Excavation is a coordination service operated by MS ECOM LLC, not an
 - [Spanish Fork, UT](https://utahcountyexcavation.com/service-areas/spanish-fork.html)
 - [Pleasant Grove, UT](https://utahcountyexcavation.com/service-areas/pleasant-grove.html)
 - [Payson, UT](https://utahcountyexcavation.com/service-areas/payson.html)
+
+## Full content
+
+- [Full site content (llms-full.txt)](https://utahcountyexcavation.com/llms-full.txt): the complete text of every page on this site, for AI crawlers and search engines.
